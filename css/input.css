@@ -1,0 +1,45 @@
+
+/* Configurações do Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Estilos gerais do MeuBolso */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F5F8F8;
+    margin: 0;
+}
+
+/* Cartões financeiros */
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    border: 1px solid #E8EEEE;
+}
+
+/* Links do menu */
+
+.sidebar-link {
+    transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+    background-color: #E6F4F2;
+    color: #087A7A;
+}
+
+.sidebar-link.active {
+    background-color: #E6F4F2;
+    color: #087A7A;
+    font-weight: 600;
+}
+
+/* Acessibilidade: navegação por teclado */
+.sidebar-link:focus-visible {
+    outline: 2px solid #087A7A;
+    outline-offset: 3px;
+}
