@@ -45,6 +45,16 @@ npx tailwindcss -i ./css/input.css -o ./css/style.css --minify
 - `main`: versão estável do projeto.
 - `develop`: desenvolvimento, testes e melhorias.
 
+
+## 🌐 Demonstração online
+
+O MeuBolso está disponível para acesso através do GitHub Pages.
+
+[Acessar o MeuBolso](https://neribeiro.github.io/MeuBolso-FIAP/)
+
+Não é necessário instalar dependências para visualizar a aplicação.
+  
+
 ## Observações
 
 Projeto acadêmico com dados financeiros fictícios, sem integração com bancos de dados ou serviços financeiros.
